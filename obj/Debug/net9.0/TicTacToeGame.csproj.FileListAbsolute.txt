@@ -1,0 +1,14 @@
+C:\Users\v-rvaddanapu\source\TicTacToeGame\bin\Debug\net9.0\TicTacToeGame.exe
+C:\Users\v-rvaddanapu\source\TicTacToeGame\bin\Debug\net9.0\TicTacToeGame.deps.json
+C:\Users\v-rvaddanapu\source\TicTacToeGame\bin\Debug\net9.0\TicTacToeGame.runtimeconfig.json
+C:\Users\v-rvaddanapu\source\TicTacToeGame\bin\Debug\net9.0\TicTacToeGame.dll
+C:\Users\v-rvaddanapu\source\TicTacToeGame\bin\Debug\net9.0\TicTacToeGame.pdb
+C:\Users\v-rvaddanapu\source\TicTacToeGame\obj\Debug\net9.0\TicTacToeGame.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\v-rvaddanapu\source\TicTacToeGame\obj\Debug\net9.0\TicTacToeGame.AssemblyInfoInputs.cache
+C:\Users\v-rvaddanapu\source\TicTacToeGame\obj\Debug\net9.0\TicTacToeGame.AssemblyInfo.cs
+C:\Users\v-rvaddanapu\source\TicTacToeGame\obj\Debug\net9.0\TicTacToeGame.csproj.CoreCompileInputs.cache
+C:\Users\v-rvaddanapu\source\TicTacToeGame\obj\Debug\net9.0\TicTacToeGame.dll
+C:\Users\v-rvaddanapu\source\TicTacToeGame\obj\Debug\net9.0\refint\TicTacToeGame.dll
+C:\Users\v-rvaddanapu\source\TicTacToeGame\obj\Debug\net9.0\TicTacToeGame.pdb
+C:\Users\v-rvaddanapu\source\TicTacToeGame\obj\Debug\net9.0\TicTacToeGame.genruntimeconfig.cache
+C:\Users\v-rvaddanapu\source\TicTacToeGame\obj\Debug\net9.0\ref\TicTacToeGame.dll
